@@ -1,20 +1,20 @@
 {
-  "name": "sqlalchemy_citext",
-  "package": "sqlalchemy-citext",
-  "version": "1.0.0",
-  "title": "مكتبة sqlalchemy_citext — مكتبة citext للغة APL للغة APL",
-  "description": "مكتبة citext للغة APL. كلمات عربية للغة APL تلف حزمة citext.",
-  "entry": "sqlalchemy_citext_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sqlalchemy-citext"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sqlalchemy_citext"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sqlalchemy_citext"
+ "name": "sqlalchemy_citext",
+ "package": "sqlalchemy-citext",
+ "version": "1.0.0",
+ "title": "مكتبة sqlalchemy_citext للغة APL",
+ "description": "مكتبة citext للغة APL. كلمات عربية للغة APL تلف حزمة citext.",
+ "entry": "sqlalchemy_citext_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sqlalchemy-citext"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sqlalchemy_citext"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sqlalchemy_citext"
 }
